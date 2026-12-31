@@ -1,6 +1,7 @@
 <!-- src/lib/components/SEO.svelte -->
 <script lang="ts">
   import { page } from '$app/stores';
+  import { base } from '$app/paths';
   
   // Props
   let { 
@@ -26,12 +27,12 @@
   } = $props();
   
   // Compute full URL
-  const url = $derived(typeof window !== 'undefined' ? window.location.href : '');
+  const url = $derived($page.url.origin + $page.url.pathname);
   
   // Compute full image URL
   const fullImageUrl = $derived(image.startsWith('http') 
     ? image 
-    : `https://communize.org${image}`);
+    : new URL(`${base}${image}`, $page.url).href);
   
   // Site defaults
   const siteName = 'Communize';

@@ -351,7 +351,7 @@
         {t.contribute.text}
       </p>
       <a
-        href="https://github.com/BjornKennethHolmstrom/communize"
+        href="https://github.com/GlobalGovernanceFrameworks/Communize"
         target="_blank"
         rel="noopener"
         class="inline-flex items-center gap-2 px-6 py-3 bg-moss-600 hover:bg-moss-700 text-white rounded-lg transition-colors font-medium"

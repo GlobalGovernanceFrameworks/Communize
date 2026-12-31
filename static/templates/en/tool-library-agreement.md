@@ -190,4 +190,4 @@ By signing, I agree to uphold this agreement and contribute to our shared tool l
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt freely to your community's needs and local legal requirements. Consider consulting legal counsel before finalizing.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt freely to your community's needs and local legal requirements. Consider consulting legal counsel before finalizing.*

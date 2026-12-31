@@ -188,7 +188,7 @@ The ultimate commons invites us home. The question is: will we accept?
 
 ---
 
-*This essay is part of the Planetary Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of global systems.*
+*This essay is part of the Planetary Commons collection on Communize, exploring how the principles of communizing apply at the scale of global systems.*
 
 *For detailed frameworks on planetary governance that treats the biosphere as commons, see:*
 - *[Ecological Intelligence & Rights Layer](https://globalgovernanceframeworks.org/frameworks/environmental-stewardship)*

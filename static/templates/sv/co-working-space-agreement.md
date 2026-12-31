@@ -908,4 +908,4 @@ Vi vill ständigt förbättra oss\! Vänligen dela dina tankar:
 
 -----
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa till er ytas specifika behov, lokala regleringar och hyreskrav. Överväg att konsultera en jurist för bindande avtal.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa till er ytas specifika behov, lokala regleringar och hyreskrav. Överväg att konsultera en jurist för bindande avtal.*

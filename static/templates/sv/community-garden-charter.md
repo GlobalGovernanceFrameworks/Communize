@@ -534,4 +534,4 @@ Genom att underteckna förbinder jag mig att upprätthålla dessa stadgar och bi
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa till ditt lokala klimat, regleringar och gemenskapens behov. Överväg att kontrollera lokala detaljplaner och skaffa nödvändiga tillstånd.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa till ditt lokala klimat, regleringar och gemenskapens behov. Överväg att kontrollera lokala detaljplaner och skaffa nödvändiga tillstånd.*

@@ -663,4 +663,4 @@ Mottagares underskrift: __________________ Datum: ______
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa till er gemenskaps behov och lokala juridiska krav. Programvaror för tidsbankning kan automatisera mycket av den spårning och matchning som beskrivs här.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa till er gemenskaps behov och lokala juridiska krav. Programvaror för tidsbankning kan automatisera mycket av den spårning och matchning som beskrivs här.*

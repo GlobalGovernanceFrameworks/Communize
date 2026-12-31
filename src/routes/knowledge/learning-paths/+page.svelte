@@ -275,7 +275,7 @@
             },
             {
               title: "Communize Toolkit",
-              author: "Communize.org",
+              author: "Communize",
               why: { 
                 en: "Templates and worksheets for community organizing",
                 sv: "Mallar och arbetsblad för gemenskapsorganisering"

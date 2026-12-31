@@ -267,7 +267,7 @@ Svaret är upp till oss.
 
 ---
 
-*Denna essä är en del av samlingen Planetära Allmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av globala system.*
+*Denna essä är en del av samlingen Planetära Allmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av globala system.*
 
 *För detaljerade ramverk om styrning av digitala allmänningar, se:*
 -   *[Ramverk för Digital Allmänning](https://globalgovernanceframeworks.org/frameworks/digital-commons)*

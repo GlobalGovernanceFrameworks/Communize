@@ -360,7 +360,7 @@ Det är den värld vi kan bygga, om vi väljer det.
 
 ---
 
-*Denna essä är en del av samlingen Planetära Allmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av globala system.*
+*Denna essä är en del av samlingen Planetära Allmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av globala system.*
 
 *För detaljerade ramverk om kosmo-lokalism och relaterade mönster, se:*
 -   *[Ramverk för Digital Allmänning](https://globalgovernanceframeworks.org/frameworks/digital-commons)*

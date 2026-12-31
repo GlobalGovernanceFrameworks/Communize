@@ -5,7 +5,6 @@ const OFFLINE_URL = './offline.html';
 const CORE_CACHE_FILES = [
   './',
   './offline.html',
-  './app.css',
   './favicon.png',
   './logo.svg'
 ];
@@ -26,7 +25,8 @@ self.addEventListener('activate', event => {
       .then(cacheNames => {
         return Promise.all(
           cacheNames
-            .filter(cacheName => cacheName !== CACHE_NAME)
+            // Other sites share this address, so only touch our own caches
+            .filter(cacheName => cacheName.startsWith('communize-') && cacheName !== CACHE_NAME)
             .map(cacheName => caches.delete(cacheName))
         );
       })

@@ -425,4 +425,4 @@ By signing, we commit to this financial transparency agreement and to stewarding
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt to your community's needs and local legal/tax requirements. Consider consulting with an accountant or financial advisor for your specific situation.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt to your community's needs and local legal/tax requirements. Consider consulting with an accountant or financial advisor for your specific situation.*

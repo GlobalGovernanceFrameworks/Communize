@@ -8,6 +8,6 @@ Your profile has been submitted for review. We'll add you to the map
 within 2-3 days and send you a confirmation email.
 
 In the meantime, feel free to explore the existing network at 
-communize.org/bioregions/baltic/map
+globalgovernanceframeworks.github.io/Communize/bioregions/baltic/map
 
 — Björn Kenneth Holmström

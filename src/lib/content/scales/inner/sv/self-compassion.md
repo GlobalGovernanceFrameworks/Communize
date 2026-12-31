@@ -236,4 +236,4 @@ Vårda dig själv väl. Inte av själviskhet, utan av systemtänkande. Du är oc
 
 ---
 
-*Denna essä är en del av samlingen Inre Allmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av individuellt medvetande.*
+*Denna essä är en del av samlingen Inre Allmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av individuellt medvetande.*

@@ -360,7 +360,7 @@ That's the world we can build, if we choose.
 
 ---
 
-*This essay is part of the Planetary Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of global systems.*
+*This essay is part of the Planetary Commons collection on Communize, exploring how the principles of communizing apply at the scale of global systems.*
 
 *For detailed frameworks on cosmo-localism and related patterns, see:*
 - *[Digital Commons Framework](https://globalgovernanceframeworks.org/frameworks/digital-commons)*

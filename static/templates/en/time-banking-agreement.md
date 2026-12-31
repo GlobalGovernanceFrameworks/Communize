@@ -663,4 +663,4 @@ Recipient Signature: __________________ Date: ______
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt to your community's needs and local legal requirements. Time banking software platforms can automate much of the tracking and matching described here.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt to your community's needs and local legal requirements. Time banking software platforms can automate much of the tracking and matching described here.*

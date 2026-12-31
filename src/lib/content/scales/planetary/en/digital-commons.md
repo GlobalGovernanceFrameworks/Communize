@@ -267,7 +267,7 @@ The answer is up to us.
 
 ---
 
-*This essay is part of the Planetary Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of global systems.*
+*This essay is part of the Planetary Commons collection on Communize, exploring how the principles of communizing apply at the scale of global systems.*
 
 *For detailed frameworks on digital commons governance, see:*
 - *[Digital Commons Framework](https://globalgovernanceframeworks.org/frameworks/digital-commons)*

@@ -237,4 +237,4 @@ Och från denna blomstring blir allt annat möjligt – gemenskap, samarbete, ko
 
 ---
 
-*Denna essä är en del av samlingen Relationella Allmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av intima relationer.*
+*Denna essä är en del av samlingen Relationella Allmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av intima relationer.*

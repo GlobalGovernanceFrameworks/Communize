@@ -188,7 +188,7 @@ Den ultimata allmänningen bjuder oss hem. Frågan är: kommer vi att acceptera?
 
 ---
 
-*Denna essä är en del av samlingen Planetära Allmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av globala system.*
+*Denna essä är en del av samlingen Planetära Allmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av globala system.*
 
 *För detaljerade ramverk om planetärt styre som behandlar biosfären som en allmänning, se:*
 -   *[Skikt för Ekologisk Intelligens & Rättigheter](https://globalgovernanceframeworks.org/frameworks/environmental-stewardship)*

@@ -245,4 +245,4 @@ The answer will change your life. And maybe, if enough of us ask it, it will cha
 
 ---
 
-*This essay is part of the Societal Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of communities and cooperatives.*
+*This essay is part of the Societal Commons collection on Communize, exploring how the principles of communizing apply at the scale of communities and cooperatives.*

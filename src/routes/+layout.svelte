@@ -22,7 +22,7 @@
 
     // Register service worker for PWA functionality
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./service-worker.js')
+      navigator.serviceWorker.register(`${base}/service-worker.js`)
         .then(registration => {
           console.log('Service Worker registered successfully:', registration.scope);
         })
@@ -43,11 +43,7 @@
     : 'Att utforska processen att kommunisera – att bygga gemenskap och skapa det gemensamma genom delade resurser, kollektiv omsorg och ömsesidig utveckling.');
   
   // Construct absolute URL for og:image
-  const ogImageUrl = $derived(
-    typeof window !== 'undefined' 
-      ? new URL(`${base}/og-image.png`, window.location.origin).href
-      : 'https://communize.org/og-image.png'
-  );
+  const ogImageUrl = $derived(new URL(`${base}/og-image.png`, $page.url).href);
 </script>
 
 <svelte:head>

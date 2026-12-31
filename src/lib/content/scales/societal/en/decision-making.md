@@ -289,6 +289,6 @@ It's messy. It's slow. It's sometimes frustrating. And it's the only way to buil
 
 ---
 
-*This essay is part of the Societal Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of communities and cooperatives.*
+*This essay is part of the Societal Commons collection on Communize, exploring how the principles of communizing apply at the scale of communities and cooperatives.*
 
 *For more on how decision-making integrates with alternative economic systems, see the [Nested Economies Framework](https://globalgovernanceframeworks.org/frameworks/nested-economies) and [AUBI Framework](https://globalgovernanceframeworks.org/frameworks/aubi) at Global Governance Frameworks.*

@@ -90,7 +90,7 @@ For questions, feedback, or collaboration inquiries:
 
 ## 🌍 **From Isolation to Communion**
 
-**Communize.org** is an invitation to participate in the great work of our time: weaving the social fabric back together. It is a call to move from a world of "me" to a world of "we," not by losing the self, but by finding it in a wider context of belonging and mutual care.
+**Communize** is an invitation to participate in the great work of our time: weaving the social fabric back together. It is a call to move from a world of "me" to a world of "we," not by losing the self, but by finding it in a wider context of belonging and mutual care.
 
 **Let's communize.**
 

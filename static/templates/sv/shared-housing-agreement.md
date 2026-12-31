@@ -300,4 +300,4 @@ Genom att underteckna förbinder vi oss till detta avtal och till att skapa ett 
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa fritt till er gemenskaps behov och lokala juridiska krav. Detta är inte ett juridiskt hyreskontrakt; konsultera en jurist för bindande hyresavtal.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa fritt till er gemenskaps behov och lokala juridiska krav. Detta är inte ett juridiskt hyreskontrakt; konsultera en jurist för bindande hyresavtal.*

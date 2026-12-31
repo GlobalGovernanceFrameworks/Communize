@@ -535,4 +535,4 @@ By signing, I commit to upholding this charter and contributing to our garden co
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt to your local climate, regulations, and community needs. Consider checking local zoning laws and obtaining necessary permits.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt to your local climate, regulations, and community needs. Consider checking local zoning laws and obtaining necessary permits.*

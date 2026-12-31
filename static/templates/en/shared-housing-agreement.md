@@ -300,4 +300,4 @@ By signing, we commit to this agreement and to creating a home together built on
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt freely to your community's needs and local legal requirements. This is not a legal lease; consult legal counsel for binding rental agreements.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt freely to your community's needs and local legal requirements. This is not a legal lease; consult legal counsel for binding rental agreements.*

@@ -341,4 +341,4 @@ We're building a world.
 
 ---
 
-*This essay is part of the Relational Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of intimate relationships.*
+*This essay is part of the Relational Commons collection on Communize, exploring how the principles of communizing apply at the scale of intimate relationships.*

@@ -549,4 +549,4 @@ If you answered "no" to several, consider waiting or seeking support first.
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt to your community's needs and context. Consider training in nonviolent communication and conflict resolution for best results.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt to your community's needs and context. Consider training in nonviolent communication and conflict resolution for best results.*

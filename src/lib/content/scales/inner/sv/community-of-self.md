@@ -101,4 +101,4 @@ Och från detta utrymme blir genuin gemenskap – inre och yttre – möjlig.
 
 ---
 
-*Denna essä är en del av samlingen Inre Allmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av individuellt medvetande.*
+*Denna essä är en del av samlingen Inre Allmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av individuellt medvetande.*

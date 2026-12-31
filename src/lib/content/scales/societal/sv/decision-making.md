@@ -289,6 +289,6 @@ Det är rörigt. Det är långsamt. Det är ibland frustrerande. Och det är det
 
 ---
 
-*Denna essä är en del av samlingen Samhällsallmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av samhällen och kooperativ.*
+*Denna essä är en del av samlingen Samhällsallmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av samhällen och kooperativ.*
 
 *För mer om hur beslutsfattande integreras med alternativa ekonomiska system, se [Ramverket för Nischade Ekonomier](https://globalgovernanceframeworks.org/frameworks/nested-economies) och [AUBI-ramverket](https://globalgovernanceframeworks.org/frameworks/adaptive-universal-basic-income) hos Global Governance Frameworks.*

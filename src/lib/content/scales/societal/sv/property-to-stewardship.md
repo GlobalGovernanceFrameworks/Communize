@@ -245,4 +245,4 @@ Svaret kommer att förändra ditt liv. Och kanske, om tillräckligt många av os
 
 ---
 
-*Denna essä är en del av samlingen Samhällsallmänningar på Communize.org, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av samhällen och kooperativ.*
+*Denna essä är en del av samlingen Samhällsallmänningar på Communize, som utforskar hur principerna för att skapa allmänningar tillämpas på nivån av samhällen och kooperativ.*

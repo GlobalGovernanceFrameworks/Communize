@@ -794,4 +794,4 @@ ________________________________
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt to your space's specific needs, local regulations, and lease requirements. Consider consulting legal counsel for binding agreements.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt to your space's specific needs, local regulations, and lease requirements. Consider consulting legal counsel for binding agreements.*

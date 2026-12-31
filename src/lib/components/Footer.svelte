@@ -1,6 +1,7 @@
 <!-- src/lib/components/Footer.svelte -->
 <script lang="ts">
   import { _ } from 'svelte-i18n';
+  import { base } from '$app/paths';
 </script>
 
 <footer class="bg-earth-800 text-earth-100 mt-20">
@@ -31,8 +32,8 @@
             <span class="text-earth-500 text-xs"> — {$_('trilogy.spiralize.subtitle')}</span>
           </li>
           <li>
-            <a href="https://communize.org" class="text-earth-300 hover:text-moss-300 transition-colors">
-              Communize.org
+            <a href="{base}/" class="text-earth-300 hover:text-moss-300 transition-colors">
+              Communize
             </a>
             <span class="text-earth-500 text-xs"> — {$_('trilogy.communize.subtitle')}</span>
           </li>

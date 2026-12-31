@@ -23,6 +23,8 @@ const config = {
 		},
 		// ADD THIS: Force UTF-8 during prerendering
 		prerender: {
+			// The address the pages are built for, used in links for search engines and shared posts
+			origin: 'https://globalgovernanceframeworks.github.io',
 			handleHttpError: 'warn',
 			handleMissingId: 'warn'
 		}

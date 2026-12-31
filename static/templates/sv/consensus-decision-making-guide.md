@@ -395,4 +395,4 @@ Utvärdera regelbundet (kvartalsvis/årligen):
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa till er grupps behov och kultur. Konsensus är en färdighet som förbättras med övning – ha tålamod med processen och varandra.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa till er grupps behov och kultur. Konsensus är en färdighet som förbättras med övning – ha tålamod med processen och varandra.*

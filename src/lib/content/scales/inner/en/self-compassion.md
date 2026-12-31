@@ -236,4 +236,4 @@ Tend yourself well. Not from selfishness, but from systems thinking. You are par
 
 ---
 
-*This essay is part of the Inner Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of individual consciousness.*
+*This essay is part of the Inner Commons collection on Communize, exploring how the principles of communizing apply at the scale of individual consciousness.*

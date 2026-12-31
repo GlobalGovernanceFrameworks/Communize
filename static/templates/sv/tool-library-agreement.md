@@ -190,4 +190,4 @@ Genom att underteckna godkänner jag att upprätthålla detta avtal och bidra ti
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa fritt till er gemenskaps behov och lokala juridiska krav. Överväg att konsultera en jurist innan ni slutför avtalet.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa fritt till er gemenskaps behov och lokala juridiska krav. Överväg att konsultera en jurist innan ni slutför avtalet.*

@@ -553,4 +553,4 @@ Om du svarade "nej" på flera, överväg att vänta eller söka stöd först.
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa till er gemenskaps behov och sammanhang. Överväg utbildning i Nonviolent Communication och konflikthantering för bästa resultat.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa till er gemenskaps behov och sammanhang. Överväg utbildning i Nonviolent Communication och konflikthantering för bästa resultat.*

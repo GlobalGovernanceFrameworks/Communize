@@ -425,4 +425,4 @@ Genom att underteckna förbinder vi oss till detta avtal om ekonomisk transparen
 
 ---
 
-*Denna mall tillhandahålls av Communize.org under CC BY-SA 4.0. Anpassa till er gemenskaps behov och lokala juridiska/skattemässiga krav. Överväg att konsultera en revisor eller ekonomisk rådgivare för er specifika situation.*
+*Denna mall tillhandahålls av [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Anpassa till er gemenskaps behov och lokala juridiska/skattemässiga krav. Överväg att konsultera en revisor eller ekonomisk rådgivare för er specifika situation.*

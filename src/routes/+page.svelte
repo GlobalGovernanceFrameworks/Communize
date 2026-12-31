@@ -286,7 +286,7 @@
     </p>
     <div class="flex flex-col sm:flex-row gap-4 justify-center">
       <a 
-        href="https://github.com/BjornKennethHolmstrom/Communize"
+        href="https://github.com/GlobalGovernanceFrameworks/Communize"
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-2 px-6 py-3 bg-earth-800 text-white rounded-lg hover:bg-earth-900 transition-colors font-medium"

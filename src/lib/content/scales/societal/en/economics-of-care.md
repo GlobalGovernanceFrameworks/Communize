@@ -299,7 +299,7 @@ The question is: will you participate?
 
 ---
 
-*This essay is part of the Societal Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of communities and cooperatives.*
+*This essay is part of the Societal Commons collection on Communize, exploring how the principles of communizing apply at the scale of communities and cooperatives.*
 
 *For detailed frameworks on alternative economic systems that center care, see:*
 - *[Hearts Currency & Nested Economies Framework](https://globalgovernanceframeworks.org/frameworks/nested-economies)*

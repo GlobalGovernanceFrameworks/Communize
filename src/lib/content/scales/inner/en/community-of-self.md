@@ -101,4 +101,4 @@ And from this space, genuine community—internal and external—becomes possibl
 
 ---
 
-*This essay is part of the Inner Commons collection on Communize.org, exploring how the principles of communizing apply at the scale of individual consciousness.*
+*This essay is part of the Inner Commons collection on Communize, exploring how the principles of communizing apply at the scale of individual consciousness.*

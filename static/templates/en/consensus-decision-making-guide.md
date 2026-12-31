@@ -396,4 +396,4 @@ Regularly assess (quarterly/annually):
 
 ---
 
-*This template is provided by Communize.org under CC BY-SA 4.0. Adapt to your group's needs and culture. Consensus is a skill that improves with practice—be patient with the process and each other.*
+*This template is provided by [Communize](https://globalgovernanceframeworks.github.io/Communize/) under CC BY-SA 4.0. Adapt to your group's needs and culture. Consensus is a skill that improves with practice—be patient with the process and each other.*
